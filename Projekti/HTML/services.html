@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>L|P Salon Website</title>
+
+    <!-- adding css  -->
+    <link rel="stylesheet" href="../CSS/style.css">
+    <!-- mediaQuery css  -->
+    <link rel="stylesheet" href="../CSS/MediaQuery.css">
+    <!-- services css  -->
+    <link rel="stylesheet" href="../CSS/services.css">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- fontawesome  -->
+    <script src="https://kit.fontawesome.com/7a6c6b42a6.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+    <header>
+        <a href="#" class="LP-logo">L|P Beauty Salon</a>
+        <div class="LP-menuToggle"></div>
+        <nav>
+            <ul>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="blog.html">Beauty Tips</a></li>
+                <li><a href="bridal.html">Bridal</a></li>
+                <li><a href="careers.html">Careers</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="membership.html">Membership</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <section class="LP-sectionFirst">
+        <h1>Services</h1>
+
+        <!-- transparent Img -->
+        <section class="LP-transform-img">
+            <img src="./img/background180.svg" alt="">
+        </section>
+    </section>
+
+
+    <!-- section second  -->
+    <section class="LP-aboutServices">
+        <div class="LP-ser-litText">Choose From Collection</div>
+        <p class="LP-ser-text">Something for everyone!</p>
+
+        <div class="LP-ser-box">
+            <div class="LP-box">
+                <div class="LP-img">
+                    <img src="./img/cleann"  alt="">
+                
+                </div>
+                <div class="LP-boxinfo">
+                    <div class="LP-ser-name">Clean Nail Art</div>
+                    <p class="LP-ser-discription"> Prefect the clean girl look</p>
+                </div>
+            </div>
+            <div class="LP-box">
+                <div class="LP-img">
+                    <img src="./img/haircut_2.jpg" alt="">
+                </div>
+                <div class="LP-boxinfo">
+
+                    <div class="LP-ser-name">Hair Styling</div>
+                    <p class="LP-ser-discription">Get the perfect hair only at L-P Beauty Salon.</p>
+                </div>
+
+            </div>
+            <div class="LP-box">
+                <div class="LP-img">
+                    <img src="./img/massage_3.jpg" alt="">
+                </div>
+                <div class="LP-boxinfo">
+
+                    <div class="LP-ser-name">Full Body Massage</div>
+                    <p class="LP-ser-discription">Time to relax and rejuvenate your body with our full body massage service.</p>
+                </div>
+
+            </div>
+            <div class="LP-box">
+                <div class="LP-img">
+                    <img src="./img/cosmetics_4.jpg" alt="">
+                </div>
+                <div class="LP-boxinfo">
+
+                    <div class="LP-ser-name">Stocked Cosmetic Store</div>
+                    <p class="LP-ser-discription">Never have a shortage of beauty products with our wide selection of cosmetics.</p>
+                </div>
+
+            </div>
+            <div class="LP-box">
+                <div class="LP-img">
+                    <img src="./img/spa_5.jpg" alt="">
+                </div>
+
+                <div class="LP-boxinfo">
+
+                    <div class="LP-ser-name">Fully Equipped Spa</div>
+                    <p class="LP-ser-discription">The PERFECT Spa Experience.</p>
+                </div>
+
+            </div>
+            <div class="LP-box">
+                <div class="LP-img">
+                    <img src="./img/botox_6.jpg" alt="">
+                </div>
+                <div class="LP-boxinfo">
+
+                    <div class="LP-ser-name">Authorized Botox</div>
+                    <p class="LP-ser-discription">A little botox never hurt anyone.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- discount section  -->
+    <section class="LP-DiscountSection">
+
+        <div class="LP-img">
+            <img src="./img/25off.png" alt="">
+        </div>
+
+        <div class="LP-textinfo">
+            <h2>Book Your Appointment Now And Get 25% Off</h2>
+            <p>Awesome Monsoon Sale - 25% Off on All Professional Make Up </p>
+        </div>
+
+        <a href="#">BOOK AN APPINTMENT</a>
+    </section>
+
+    <!-- ----slider----- -->
+    <section class="LP-imgslidertext">
+        <div class="LP-imgslider">
+            <img src="./img/bestbrindalOffer1.jpg" alt="" class="LP-slide">
+            <img src="./img/bestbrindalOffer2.jpg" alt="" class="LP-slide">
+            <img src="./img/bestbrindalOffer3.jpg" alt="" class="LP-slide">
+
+            <i class="fa-solid fa-chevron-left LP-prev" onclick="goPrev()"></i>
+            <i class="fa-solid fa-chevron-right LP-next" onclick="goNext()"></i>
+        </div>
+
+        <div class="LP-slideText">
+            <div class="LP-st-heading">The Best Bridal Makeup Offer</div>
+            <p class="LP-lit-text">You Can Highligh a special service here. This can then be bifurcated into smaller steps
+                or parts as done below. Describe it here.</p>
+
+            <div class="LP-lit-service">
+                <div class="LP-textinfo">
+                    <div class="LP-ti-head">Pre-Wedding Photo shoot</div>
+                    <p class="LP-des">This is a shor description elaborating the service you have mentioned above.</p>
+                </div>
+                <div class="LP-textinfo">
+                    <div class="LP-ti-head">The Engagement Day</div>
+                    <p class="LP-des">This is a shor description elaborating the service you have mentioned above.</p>
+                </div>
+                <div class="LP-textinfo">
+                    <div class="LP-ti-head">The Grand Wedding Day</div>
+                    <p class="LP-des">This is a shor description elaborating the service you have mentioned above.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="LP-beforefooter">
+        <div class="LP-box">
+            <div class="LP-logo">Beauty Salon</div>
+            <div class="LP-bf-text">L|PCode</div>
+            <p class="LP-para">Feel free to use our code to get the best deals!</p>
+
+            <div class="LP-bf-text">Subscribe For Offers</div>
+            <div class="LP-subscribe">
+                <input type="text" name="" id="LP-subscribe-input">
+                <button class="LP-btn">subscribe</button>
+            </div>
+        </div>
+
+        <div class="LP-box">
+            <div class="LP-bf-text">Quick Links</div>
+            <ul>
+              
+            </ul>
+
+            <div class="LP-bf-text">Follow Us</div>
+            <div class="LP-icons"><li><a href="products.html">Products</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="blog.html">Beauty Tips</a></li>
+                <li><a href="bridal.html">Bridal</a></li>
+                <li><a href="careers.html">Careers</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="membership.html">Membership</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                
+                <a href="#" class="fa-brands fa-facebook-f"></a>
+                <a href="#" class="fa-brands fa-google"></a>
+                <a href="#" class="fa-brands fa-instagram"></a>
+                <a href="#" class="fa-brands fa-youtube"></a>
+            </div>
+        </div>
+
+        <div class="LP-box">
+            <div class="LP-bf-text">Say Hi! </div>
+            <ul class="LP-SayHi">
+                <li><a href="./index.html">LeonitaProkshiBeauty@gmail.com</a></li>
+                <li><a href="./about.html">LeonitaProkshiBeauty@gmail.com</a></li>
+            </ul>
+
+            <div class="LP-bf-text">Call Us</div>
+            <ul class="LP-SayHi">
+                <li>Phone :+3834400000</li>
+                <li>Toll Free:+3834400000</li>
+            </ul>
+
+            <div class="LP-bf-text">Find Us</div>
+
+            <div class="LP-address">
+                Universiteti Isa Boletini,Mitrovica, Kosovo
+            </div>
+
+        </div>
+    </div>
+
+
+    <footer>
+        <div class="LP-fbox">Copyright &copy; L|P Beauty Salon</div>
+        <div class="LP-fbox">Powered By L|P Beauty Salon</div>
+    </footer>
+
+    <script src="./js/script.js"></script>
+
+</body>
+
+</html>

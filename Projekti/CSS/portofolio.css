@@ -1,0 +1,208 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat&family=Open+Sans&family=Philosopher&family=Poppins:wght@300&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+
+}
+
+:root {
+    --font-01: 'Poppins', sans-serif;
+    --font-02: 'Philosopher', sans-serif;
+
+    /* color  */
+    --global-color-0: #e41345;
+    --global-color-1: #f70077;
+    --global-color-2: #1a1a1a;
+    --global-color-3: #3e4359;
+    --global-color-4: #f7f7f7;
+    --global-color-5: #fff;
+    --global-color-6: #243673;
+    --global-color-7: #BFD1FF;
+
+}
+
+/* sectionFirst */
+
+.LP-sectionFirst {
+    padding: 12rem 0% 15rem;
+}
+
+.LP-sectionFirst::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    opacity: .7;
+}
+
+.LP-sectionFirst h1 {
+    text-align: center;
+    font-size: 5rem;
+    font-family: var(--font-02);
+    color: #fff;
+    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.5);
+    animation: fadeInUp 1s ease-out;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+.LP-gallery {
+    margin: 5rem 2%;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 300px));
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.LP-gallery img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 0 17px var(--global-color-2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.LP-gallery img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+/* DiscountSection */
+
+.LP-DiscountSection {
+    padding: 5rem 5%;
+}
+
+/* before footer  */
+
+.LP-beforefooter {
+    padding: 2rem 2%;
+    display: grid;
+    grid-template-columns: 50% 25% 25%;
+    gap: 2rem;
+    color: #1a1a1a;
+ 
+
+}
+.LP-beforefooter .LP-box {
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+
+
+}
+
+
+.LP-beforefooter .LP-box .LP-logo {
+    color: var(--global-color-1);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: xx-large;
+    font-family: var(--font-02);
+    text-shadow: .5px .5px 3px var(--global-color-1);
+    transition: .4s;
+    width: fit-content;
+
+
+}
+
+.LP-beforefooter .LP-box .LP-logo:hover {
+    transform: scale(1.1);
+    background-color: linear-gradient(to right, #f70077, #e41345);
+
+}
+
+.LP-beforefooter .LP-box .LP-bf-text {
+    text-decoration: none;
+    /* font-weight: 600; */
+    font-size: xx-large;
+    font-family: var(--font-02);
+    background-color: linear-gradient(to right, #f70077, #e41345);
+
+}
+
+.LP-beforefooter .LP-box a {
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    background-color: linear-gradient(to right, #f70077, #e41345);
+
+}
+
+
+.LP-beforefooter .LP-box .LP-subscribe {
+    display: flex;
+    background-color: linear-gradient(to right, #f70077, #e41345);
+
+}
+
+.LP-beforefooter .LP-box .LP-subscribe input {
+    width: 60%;
+    height: 55px;
+    padding: .5rem;
+    background-color: linear-gradient(to right, #f70077, #e41345);
+
+}
+
+.LP-beforefooter .LP-box .LP-subscribe .LP-btn {
+    border: none;
+    box-sizing: border-box;
+    
+    background-color: linear-gradient(to right, #f70077, #e41345);
+    color: #000000;
+    padding: .8rem 2rem;
+    font-size: 20px;
+    transition: all .4s ease;
+}
+
+.LP-beforefooter .LP-box .LP-subscribe .LP-btn:hover {
+    background-color: var(--global-color-0);
+}
+
+.LP-beforefooter .LP-box .LP-icon a {
+    border: 1px solid var(--global-color-1);
+    padding: .5rem;
+    background-color: var(--global-color-1);
+    transition: all .5s ease;
+}
+
+.LP-beforefooter .LP-box .LP-icon a:hover {
+    background-color: var(--global-color-0);
+}
+
+.LP-beforefooter .LP-box .LP-address {
+    padding-right: 1rem;
+}
+
+/* footer */
+.LP-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2rem 2%;
+    background-color: color-mix(in srgb, rgb(252, 129, 149) 40%, pink 60%);
+    color: #000000;
+}
+.LP-SayHi a{
+   text-decoration: none;
+   color: #eeeeee;
+}

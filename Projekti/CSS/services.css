@@ -1,0 +1,413 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat&family=Open+Sans&family=Philosopher&family=Poppins:wght@300&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+
+}
+
+:root {
+    --font-01: 'Poppins', sans-serif;
+    --font-02: 'Philosopher', sans-serif;
+
+    /* color  */
+    --global-color-0: #e41345;
+    --global-color-1: #f70077;
+    --global-color-2: #1a1a1a;
+    --global-color-3: #3e4359;
+    --global-color-4: #f7f7f7;
+    --global-color-5: #fff;
+    --global-color-6: #243673;
+    --global-color-7: #BFD1FF;
+
+}
+
+/* sectionFirst */
+
+.LP-sectionFirst {
+    padding: 12rem 0% 15rem;
+    position: relative;
+}
+
+.LP-sectionFirst::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, rgba(247, 0, 119, 0.8), rgba(228, 19, 69, 0.8)), url("../img/serviceBackGround.jpg");
+    z-index: -1;
+    opacity: .9;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.LP-sectionFirst h1 {
+    text-align: center;
+    font-size: 5rem;
+    font-family: var(--font-02);
+    color: #fff;
+    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.5);
+    animation: fadeInUp 1s ease-out;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* aboutServices */
+
+.LP-aboutServices {
+    padding: 5rem 5%;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    background: linear-gradient(135deg, #fff, #f8f9fa);
+    margin: 2rem 0;
+}
+
+.LP-aboutServices .LP-ser-litText {
+    font-size: 2.5rem;
+    font-weight: 600;
+    font-family: var(--font-02);
+    text-align: center;
+    color: var(--global-color-1);
+    margin-bottom: 1rem;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.LP-aboutServices .LP-ser-text {
+    text-align: center;
+    margin-bottom: 3rem;
+    font-size: 1.2rem;
+    color: var(--global-color-3);
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.LP-aboutServices .LP-ser-box {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    color: #fff;
+}
+
+.LP-aboutServices .LP-ser-box .LP-box {
+    position: relative;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    transition: all 0.4s ease;
+    cursor: pointer;
+    height: 350px;
+}
+
+.LP-aboutServices .LP-ser-box .LP-box:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+}
+
+.LP-aboutServices .LP-ser-box .LP-box::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, rgba(247, 0, 119, 0.3), rgba(228, 19, 69, 0.3));
+    z-index: 1;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+.LP-aboutServices .LP-ser-box .LP-box:hover::before {
+    opacity: 1;
+}
+
+.LP-aboutServices .LP-ser-box .LP-box .LP-img {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    position: relative;
+}
+
+.LP-aboutServices .LP-ser-box .LP-box .LP-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.LP-aboutServices .LP-ser-box .LP-box:hover .LP-img img {
+    transform: scale(1.1);
+}
+
+.LP-aboutServices .LP-ser-box .LP-box .LP-boxinfo {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.8), transparent);
+    padding: 2rem 1.5rem 1.5rem;
+    z-index: 2;
+    transform: translateY(20px);
+    transition: transform 0.4s ease;
+}
+
+.LP-aboutServices .LP-ser-box .LP-box:hover .LP-boxinfo {
+    transform: translateY(0);
+}
+
+.LP-aboutServices .LP-ser-box .LP-box .LP-boxinfo .LP-ser-name {
+    font-size: 1.5rem;
+    font-weight: 700;
+    font-family: var(--font-02);
+    color: #fff;
+    margin-bottom: 0.5rem;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.LP-aboutServices .LP-ser-box .LP-box .LP-boxinfo .LP-ser-discription {
+    font-family: var(--font-01);
+    font-size: 0.95rem;
+    color: #fff;
+    line-height: 1.4;
+    margin: 0;
+}
+
+/* -------DiscountSection------- */
+.LP-DiscountSection {
+    padding: 7rem 5%;
+    margin-bottom: 4rem;
+    background: linear-gradient(135deg, var(--global-color-1), var(--global-color-0));
+    border-radius: 20px;
+    margin: 4rem 5%;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+    color: #fff;
+    position: relative;
+    overflow: hidden;
+}
+
+.LP-DiscountSection::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(255, 255, 255, 0.1) 0%, transparent 70%);
+    animation: rotate 20s linear infinite;
+}
+
+@keyframes rotate {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.LP-DiscountSection .LP-img {
+    flex: 1;
+    text-align: center;
+    position: relative;
+    z-index: 2;
+}
+
+.LP-DiscountSection .LP-img img {
+    max-width: 200px;
+    height: auto;
+    animation: bounce 2s ease-in-out infinite;
+}
+
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% {
+        transform: translateY(0);
+    }
+    40% {
+        transform: translateY(-10px);
+    }
+    60% {
+        transform: translateY(-5px);
+    }
+}
+
+.LP-DiscountSection .LP-textinfo {
+    flex: 2;
+    position: relative;
+    z-index: 2;
+}
+
+.LP-DiscountSection .LP-textinfo h2 {
+    font-size: 2.5rem;
+    font-family: var(--font-02);
+    margin-bottom: 1rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.LP-DiscountSection .LP-textinfo p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+    opacity: 0.9;
+}
+
+.LP-DiscountSection a {
+    display: inline-block;
+    background: #fff;
+    color: var(--global-color-1);
+    padding: 1rem 2rem;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: 600;
+    font-family: var(--font-01);
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    position: relative;
+    z-index: 2;
+}
+
+.LP-DiscountSection a:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+    background: var(--global-color-4);
+}
+
+
+/* --------img slider------- */
+
+.LP-imgslidertext {
+    /* height: 100vh; */
+    display: flex;
+    /* align-items: center; */
+    justify-content: center;
+    gap: 2rem;
+    margin-bottom: 4rem;
+
+}
+
+.LP-imgslidertext .LP-imgslider {
+    width: 400px;
+    box-shadow: 0 0 18px #1a1a1a;
+    position: relative;
+    overflow: hidden;
+    height: 100%;
+    border-radius: 10px;
+    padding: 18rem 0;
+    margin: 1rem;
+
+}
+
+.LP-imgslidertext .LP-imgslider .LP-slide {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    height: 100%;
+    z-index: -1;
+    transition: all .5s ease;
+    top: 0;
+    left: 0;
+}
+
+.LP-imgslidertext .LP-imgslider .LP-prev {
+    position: absolute;
+    left: 0%;
+    top: 50%;
+    margin-left: 1rem;
+    color: wheat;
+    transition: .4s;
+    cursor: pointer;
+
+}
+
+.LP-imgslidertext .LP-imgslider .LP-next {
+    position: absolute;
+    right: 0%;
+    top: 50%;
+    margin-right: 1rem;
+    color: wheat;
+    transition: .4s;
+    cursor: pointer;
+
+}
+
+.LP-imgslidertext .LP-imgslider .LP-prev:hover,
+.LP-imgslidertext .LP-imgslider .LP-next:hover {
+    transform: scale(2);
+    color: var(--global-color-1);
+    transition: all 4 ease;
+
+}
+
+.LP-imgslidertext .LP-slideText {
+    width: 60%;
+    /* display: flex;
+    flex-direction: column;
+    gap: 1rem; */
+    overflow-y: hidden;
+    margin: 1rem;
+
+
+}
+
+.LP-imgslidertext .LP-slideText .LP-st-heading {
+    color: var(--global-color-0);
+    font-size: 2.5rem;
+    font-family: var(--font-02);
+    font-weight: 0;
+}
+
+.LP-imgslidertext .LP-slideText .LP-lit-text {
+    font-size: 1.2rem;
+    color: var(--global-color-3);
+}
+
+.LP-imgslidertext .LP-slideText .LP-lit-service {
+    padding: 3rem 0 0;
+
+}
+
+.LP-imgslidertext .LP-slideText .LP-lit-service .LP-textinfo {
+    padding: 1rem 0 0;
+}
+
+.LP-imgslidertext .LP-slideText .LP-lit-service .LP-textinfo .ti-head {
+    font-family: var(--font-02);
+    color: black;
+    font-size: 1.6rem;
+    margin-bottom: 1rem;
+}
+
+.LP-imgslidertext .LP-slideText .LP-lit-service .LP-textinfo .des {}
+
+/* footer */
+
+footer {
+    background-color: #c45688;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+}
+
+footer .LP-fbox {
+    font-size: 0.9rem;
+}

@@ -1,0 +1,49 @@
+/* GENERAL STYLES */
+body {
+    background-color: #fff0f6;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* HEADER */
+.page-title {
+    font-family: 'Playfair Display', serif;
+    color: #d63384;
+    font-size: 2.5rem;
+}
+
+.subtitle {
+    color: #6c757d;
+}
+
+/* PRICE CARDS */
+.price-card {
+    background-color: white;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 10px 20px rgba(214, 51, 132, 0.15);
+    height: 100%;
+}
+
+.card-title {
+    text-align: center;
+    color: #d63384;
+    margin-bottom: 20px;
+}
+
+/* LIST */
+.price-card ul li {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px dashed #f3c1d9;
+    padding: 8px 0;
+}
+
+/* FOOTER */
+footer {
+    background-color: #ffd6e8;
+}
+footer p {
+    text-align: center;
+    padding: 15px 0;
+    color: #6c757d;
+}

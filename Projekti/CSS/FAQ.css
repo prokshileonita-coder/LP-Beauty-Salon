@@ -1,0 +1,31 @@
+LP-faq-section {
+padding: 40px 0;
+background-color: #d13373;
+}
+
+.LP-faq-section h2 {
+color: #d63384;
+font-weight: bold;
+}
+
+.LP-faq-item {
+margin-bottom: 10px;
+}
+
+.LP-faq-accordion .accordion-button {
+background-color: #f8d7e8;
+color: #000;
+}
+
+.LP-faq-accordion .accordion-button:not(.collapsed) {
+background-color: #f1b0d3;
+}
+
+.LP-faq-accordion .accordion-body {
+background-color: #fff0f6;
+font-size: 16px;
+}
+
+.LP-faq-accordion .accordion-button::after {
+filter: invert(1);
+}

@@ -1,0 +1,505 @@
+header {
+    position: absolute;
+    /* position: relative; */
+    height: 86px;
+    width: 100%;
+    padding: 0 2%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 99999999999999999999999;
+
+    /* background-color: #1a1a1a; */
+    /* for sometime only after that we will remove it */
+}
+
+header .LP-logo {
+    color: var(--global-color-1);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: xx-large;
+    font-family: var(--font-02);
+    text-shadow: .5px .5px 3px var(--global-color-1);
+    transition: .4s;
+}
+
+header .LP-logo:hover {
+    transform: scale(1.1);
+}
+
+header ul {
+    position: relative;
+}
+
+header ul li {
+    list-style: none;
+    float: left;
+    position: relative;
+}
+
+header ul li a {
+    font-size: 1.1em;
+    padding: 20px 20px;
+    text-decoration: none;
+    color: #000000;
+    display: flex;
+    justify-content: space-between;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+header ul li a:hover {
+    color: #ac26b5;
+}
+
+header ul li #LP-NavNum {
+    border: 2px solid var(--global-color-0);
+    padding: 20px 35px;
+    border-radius: 5px;
+    font-size: large;
+    font-weight: 700;
+    color: #fff;
+}
+
+header ul li #LP-NavNum:hover {
+    background-color: var(--global-color-0);
+}
+
+/* Now it's time to make it responsive  */
+@media (max-width:1024px) {
+
+    header {
+        padding: 10px;
+        overflow-x: visible;
+    }
+
+    header nav {
+        position: absolute;
+        width: 100%;
+        top: 88px;
+        left: 0;
+        display: none;
+    }
+
+    header.active nav {
+        display: block;
+    }
+
+    header ul li {
+        width: 100%;
+    }
+
+    header ul li a {
+        border: 1px solid #434343;
+        position: relative;
+        z-index: 3;
+        font-weight: 800;
+    }
+
+    header ul li a:hover {
+        color: var(--global-color-3);
+    }
+
+    header ul li a:before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: var(--global-color-1);
+        z-index: -1;
+        opacity: .8;
+    }
+
+    header ul li #LP-NavNum {
+        width: fit-content;
+        display: none;
+    }
+
+    /* menuToggle */
+    .LP-menuToggle {
+        position: relative;
+        width: 40px;
+        height: 50px;
+        cursor: pointer;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .LP-menuToggle::before {
+        content: '';
+        position: absolute;
+        width: 100%;
+        height: 3px;
+        background: #fff;
+        box-shadow: 0 12px #fff;
+        transform: translateY(-12px);
+
+    }
+
+    .LP-menuToggle::after {
+        content: '';
+        position: absolute;
+        width: 100%;
+        height: 3px;
+        background: #fff;
+        transform: translateY(12px);
+    }
+
+    /* .active  */
+    header.LP-active .LP-menuToggle::before {
+        transform: rotate(45deg);
+        box-shadow: 0 0 #Fff;
+    }
+
+    header.LP-active .LP-menuToggle::after {
+        transform: rotate(315deg);
+    }
+
+    section.LP-active {
+        position: relative;
+    }
+
+    section.LP-active:after {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: #474747;
+        z-index: 1;
+        opacity: .91;
+    }
+}
+
+/* before footer  */
+
+.LP-beforefooter {
+    padding: 2rem 2%;
+    display: grid;
+    grid-template-columns: 50% 25% 25%;
+    gap: 2rem;
+    color: #1a1a1a;
+ 
+
+}
+.LP-beforefooter .LP-box {
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+
+
+}
+
+
+.LP-beforefooter .LP-box .LP-logo {
+    color: var(--global-color-1);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: xx-large;
+    font-family: var(--font-02);
+    text-shadow: .5px .5px 3px var(--global-color-1);
+    transition: .4s;
+    width: fit-content;
+
+
+}
+
+.LP-beforefooter .LP-box .LP-logo:hover {
+    transform: scale(1.1);
+    background-color: linear-gradient(to right, #f70077, #e41345);
+
+}
+
+.LP-beforefooter .LP-box .LP-bf-text {
+    text-decoration: none;
+    /* font-weight: 600; */
+    font-size: xx-large;
+    font-family: var(--font-02);
+    background-color: linear-gradient(to right, #f70077, #e41345);
+
+}
+.LP-bf-text ul li{
+    list-style: none;
+}
+
+.LP-beforefooter .LP-box a {
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    background-color: linear-gradient(to right, #f70077, #e41345);
+    list-style: none;
+}
+.LP-beforefooter .LP-box a:hover {
+    color: #007bff;
+}
+
+
+.LP-beforefooter .LP-box .LP-subscribe {
+    display: flex;
+    background-color: linear-gradient(to right, #f70077, #e41345);
+
+}
+
+.LP-beforefooter .LP-box .LP-subscribe input {
+    width: 60%;
+    height: 55px;
+    padding: .5rem;
+    background-color: linear-gradient(to right, #f70077, #e41345);
+
+}
+
+.LP-beforefooter .LP-box .LP-subscribe .LP-btn {
+    border: none;
+    box-sizing: border-box;
+    
+    background-color: linear-gradient(to right, #f70077, #e41345);
+    color: #000000;
+    padding: .8rem 2rem;
+    font-size: 20px;
+    transition: all .4s ease;
+}
+
+.LP-beforefooter .LP-box .LP-subscribe .LP-btn:hover {
+    background-color: var(--global-color-0);
+}
+
+.LP-beforefooter .LP-box .LP-icon a {
+    border: 1px solid var(--global-color-1);
+    padding: .5rem;
+    background-color: var(--global-color-1);
+    transition: all .5s ease;
+}
+
+.LP-beforefooter .LP-box .LP-icon a:hover {
+    background-color: var(--global-color-0);
+}
+
+.LP-beforefooter .LP-box .LP-address {
+    padding-right: 1rem;
+}
+
+/* footer */
+.LP-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2rem 2%;
+    background-color: color-mix(in srgb, rgb(252, 129, 149) 40%, pink 60%);
+    color: #000000;
+}
+.LP-SayHi a{
+   text-decoration: none;
+   color: #000000;
+}
+
+/* Membership Hero Section */
+.LP-membership-hero {
+    padding: 12rem 0 8rem;
+    position: relative;
+    background: linear-gradient(135deg, rgba(247, 0, 119, 0.8), rgba(228, 19, 69, 0.8)), url("../img/membership-bg.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    text-align: center;
+}
+
+.LP-membership-hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(45deg, rgba(247, 0, 119, 0.1), rgba(228, 19, 69, 0.1));
+    z-index: 1;
+}
+
+.LP-membership-hero h1 {
+    position: relative;
+    z-index: 2;
+    color: #fff;
+    font-size: 4rem;
+    font-family: var(--font-02);
+    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.5);
+    animation: fadeInUp 1s ease-out;
+    margin: 0;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Membership Section */
+.LP-membership-section {
+    padding: 5rem 2%;
+    background: linear-gradient(135deg, #fff, #f8f9fa);
+    position: relative;
+}
+
+.LP-membership-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle at 20% 80%, rgba(247, 0, 119, 0.05) 0%, transparent 50%),
+                radial-gradient(circle at 80% 20%, rgba(228, 19, 69, 0.05) 0%, transparent 50%);
+    z-index: 0;
+}
+
+.LP-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+.LP-text-center {
+    text-align: center;
+}
+
+.LP-mb-4 {
+    margin-bottom: 1.5rem;
+}
+
+.LP-mb-5 {
+    margin-bottom: 3rem;
+}
+
+.LP-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    justify-content: center;
+}
+
+.LP-col-lg-4 {
+    grid-column: span 1;
+}
+
+.LP-membership-card {
+    background: linear-gradient(135deg, #fff, #f9f9f9);
+    border: none;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+    transition: all 0.4s ease;
+    height: 100%;
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.LP-membership-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(90deg, var(--global-color-1), var(--global-color-0));
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.LP-membership-card::after {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(247, 0, 119, 0.05) 0%, transparent 70%);
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    z-index: 0;
+}
+
+.LP-membership-card:hover::before {
+    opacity: 1;
+}
+
+.LP-membership-card:hover::after {
+    opacity: 1;
+}
+
+.LP-membership-card:hover {
+    transform: translateY(-15px) scale(1.02);
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.2);
+}
+
+.LP-card-body {
+    padding: 2rem;
+    text-align: center;
+}
+
+.LP-card-title {
+    font-size: 1.8rem;
+    font-weight: bold;
+    font-family: var(--font-02);
+    color: var(--global-color-1);
+    margin-bottom: 1rem;
+}
+
+.LP-card-price {
+    font-size: 1.5rem;
+    color: var(--global-color-0);
+    font-weight: bold;
+    margin-bottom: 1.5rem;
+    display: block;
+}
+
+.LP-list-unstyled {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 2rem 0;
+}
+
+.LP-list-unstyled li {
+    padding: 0.5rem 0;
+    border-bottom: 1px solid #eee;
+    color: #666;
+}
+
+.LP-list-unstyled li:last-child {
+    border-bottom: none;
+}
+
+.LP-btn {
+    background: linear-gradient(135deg, var(--global-color-1), var(--global-color-0));
+    color: white;
+    border: none;
+    padding: 1rem 2rem;
+    border-radius: 25px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.LP-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(247, 0, 119, 0.4);
+    color: white;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .LP-subscribe { flex-direction: column; }
+    .LP-btn { width: 100%; }
+    .LP-fbox { text-align: center !important; }
+    .LP-membership-card { margin-bottom: 20px; }
+}

@@ -1,0 +1,36 @@
+/* Footer and Beforefooter */
+.LP-beforefooter { background-color: #f5b6dc; padding: 50px 0; border-top: 1px solid #ea56c2; }
+.LP-box { margin-bottom: 30px; }
+.LP-logo { font-size: 1.5rem; font-weight: bold; color: #f3309b; margin-bottom: 10px; }
+.LP-bf-text { font-size: 1.1rem; font-weight: 600; color: #9e9d9e; margin-bottom: 15px; }
+.LP-para { font-size: 0.9rem; color: #5d5c5c; line-height: 1.5; margin-bottom: 20px; }
+.LP-subscribe { display: flex; gap: 10px; margin-top: 10px; }
+.LP-btn { background-color: #007bff; color: white; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer; transition: background-color 0.3s; }
+.LP-btn:hover { background-color: #0056b3; }
+.LP-box ul { list-style: none; padding: 0; }
+.LP-box ul li { margin-bottom: 8px; }
+.LP-box ul li a { color: #007bff; text-decoration: none; transition: color 0.3s; }
+.LP-box ul li a:hover { color: #0056b3; }
+.LP-icons { display: flex; gap: 15px; margin-top: 10px; }
+.LP-icons a { color: #555; font-size: 1.5rem; transition: color 0.3s; }
+.LP-icons a:hover { color: #007bff; }
+.LP-SayHi { list-style: none; padding: 0; }
+.LP-SayHi li { margin-bottom: 5px; color: #666; }
+.LP-SayHi li a { color: #007bff; text-decoration: none; }
+.LP-address { font-size: 0.9rem; color: #666; line-height: 1.5; }
+.LP-footer { background-color: #343a40; color: white; padding: 20px 0; text-align: center; }
+.LP-fbox { font-size: 0.9rem; }
+
+/* Careers Section */
+.LP-careers-card { border: 1px solid #ddd; border-radius: 8px; transition: transform 0.3s; height: 100%; }
+.LP-careers-card:hover { transform: translateY(-5px); box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+.LP-card-title { font-size: 1.2rem; font-weight: bold; }
+.LP-card-text { font-size: 0.9rem; color: #666; }
+
+/* Responsive */
+@media (max-width: 768px) {
+    .LP-subscribe { flex-direction: column; }
+    .LP-btn { width: 100%; }
+    .LP-fbox { text-align: center !important; }
+    .LP-careers-card { margin-bottom: 20px; }
+}

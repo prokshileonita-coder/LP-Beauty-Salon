@@ -1,0 +1,269 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat&family=Open+Sans&family=Philosopher&family=Poppins:wght@300&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+
+}
+
+:root {
+    --font-01: 'Poppins', sans-serif;
+    --font-02: 'Philosopher', sans-serif;
+
+    /* color  */
+    --global-color-0: #e41345;
+    --global-color-1: #f70077;
+    --global-color-2: #1a1a1a;
+    --global-color-3: #3e4359;
+    --global-color-4: #f7f7f7;
+    --global-color-5: #fff;
+    --global-color-6: #243673;
+    --global-color-7: #BFD1FF;
+
+}
+
+/* sectionFirst */
+
+.LP-sectionFirst {
+    padding: 12rem 0% 15rem;
+}
+
+.LP-sectionFirst::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    /* background-color: var(--global-color-2); */
+    background-image: url("../img/serviceBackGround.jpg");
+    z-index: -1;
+    opacity: .7;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.LP-sectionFirst h1 {
+    text-align: center;
+    font-size: 5rem;
+    font-family: var(--font-02);
+}
+
+/* second section  */
+
+.LP-AboutMeInDetail {
+    padding: 2.5rem 5%;
+    display: flex;
+    gap: 2rem;
+}
+
+.LP-AboutMeInDetail .LP-img {
+    max-width: 400px;
+}
+
+.LP-AboutMeInDetail .LP-img img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.LP-AboutMeInDetail .LP-infoAboutMe {
+    width: 70%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.LP-AboutMeInDetail .LP-infoAboutMe h1 {
+    color: var(--global-color-1);
+    font-family: var(--font-02);
+}
+
+.LP-AboutMeInDetail .LP-infoAboutMe .LP-p-text {
+    font-family: var(--font-02);
+}
+
+/* .LP-AboutMeInDetail .LP-infoAboutMe .LP-para {} */
+
+.LP-AboutMeInDetail .LP-infoAboutMe h2 {
+    font-family: var(--font-02);
+    color: var(--global-color-1);
+
+}
+
+.LP-AboutMeInDetail .LP-infoAboutMe .LP-iconLink {
+    display: flex;
+    gap: 2rem;
+}
+
+.LP-AboutMeInDetail .LP-infoAboutMe .LP-iconLink i {
+    color: var(--global-color-1);
+    overflow-y: hidden;
+}
+
+.LP-AboutMeInDetail .LP-infoAboutMe .LP-iconLink i a {
+    padding-left: 10px;
+    text-decoration: none;
+    color: black;
+    font-family: var(--font-01);
+    transition: all .4s ease;
+}
+
+.LP-AboutMeInDetail .LP-infoAboutMe .LP-iconLink i a:hover {
+    color: var(--global-color-1);
+}
+
+
+/* -----------section three--------------- */
+
+.LP-aboutTeam-Info {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 3rem 2%;
+    text-align: center;
+}
+
+.LP-aboutTeam-Info .LP-teamText {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.LP-aboutTeam-Info .LP-teamText .LP-t-team {
+    font-family: var(--font-02);
+    font-weight: 400;
+}
+
+.LP-aboutTeam-Info .LP-teamText .LP-t-heading {
+    font-size: 2rem;
+    font-weight: 400;
+    font-family: var(--font-02);
+    color: var(--global-color-1);
+}
+
+/* .aboutTeam-Info .teamText .t-lines {} */
+
+.LP-aboutTeam-Info .LP-teamImgInfo {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(100px, 300px));
+    gap: 2rem;
+    margin: auto;
+    padding: 2rem;
+}
+
+.LP-aboutTeam-Info .LP-teamImgInfo .LP-box {
+    overflow: hidden;
+    border-radius: 2%;
+    box-shadow: 0 0 18px 2px #d1d1d1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+    position: relative;
+
+}
+
+
+
+.LP-aboutTeam-Info .LP-teamImgInfo .LP-box .LP-img {
+    width: 100%;
+    height: 100%;
+    overflow-y: hidden;
+}
+
+.LP-aboutTeam-Info .LP-teamImgInfo .LP-box .LP-img img {
+    width: 100%;
+    height: 100%;
+    border-radius: 2%;
+}
+
+.LP-aboutTeam-Info .LP-teamImgInfo .LP-box .LP-t-name {
+    overflow-y: hidden;
+    margin-top: 2rem;
+    letter-spacing: 2px;
+    padding: .2rem 0;
+}
+
+.LP-aboutTeam-Info .LP-teamImgInfo .LP-box .LP-t-position {
+    overflow-y: hidden;
+    margin-top: .7rem;
+    padding: .2rem 0;
+
+}
+
+.LP-aboutTeam-Info .LP-teamImgInfo .LP-box.fourthBox {
+    position: relative;
+    color: #fff;
+}
+
+.LP-aboutTeam-Info .LP-teamImgInfo .LP-box.fourthBox::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url("../img/discountBackGround.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    z-index: -1;
+    opacity: .7;
+}
+
+.LP-aboutTeam-Info .LP-teamImgInfo .LP-box.LP-fourthBox::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: var(--global-color-0);
+    z-index: -1;
+    opacity: .7;
+
+}
+
+.LP-aboutTeam-Info .LP-teamImgInfo .LP-box.LP-fourthBox .LP-ak-disc {
+    font-size: 1.6rem;
+    font-family: var(--font-02);
+    position: absolute;
+    top: 6%;
+    padding: 1rem;
+}
+
+.LP-aboutTeam-Info .LP-teamImgInfo .LP-box.LP-fourthBox .LP-ak-sale {
+    position: absolute;
+    top: 40%;
+    padding: 1rem;
+}
+
+.LP-aboutTeam-Info .LP-teamImgInfo .LP-box.LP-fourthBox .LP-btn {
+    position: absolute;
+    bottom: 2rem;
+    border: 1px solid #fff;
+    margin: 0 5%;
+    display: flex;
+    border-radius: 5px;
+}
+
+.LP-aboutTeam-Info .LP-teamImgInfo .LP-box.LP-fourthBox .LP-btn a {
+    text-decoration: none;
+    color: #fff;
+    text-align: center;
+    font-size: 18px;
+    padding: .5rem 1.5rem;
+    transition: all .4s ease;
+
+}
+
+.LP-aboutTeam-Info .LP-teamImgInfo .LP-box.LP-fourthBox .LP-btn a:hover {
+    background-color: #fff;
+    color: var(--global-color-1);
+}
